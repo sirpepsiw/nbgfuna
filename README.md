@@ -1,36 +1,58 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Funa NBG Digital
 
-## Getting Started
+Sitio de Funa NBG Digital: estudio de contenido, paid media, branding y analítica para crecer en redes. Estética dark neon tech con paleta negra, verde lima eléctrico y blanco.
 
-First, run the development server:
+## Stack
+
+- Next.js 16 (App Router, Cache Components)
+- React 19 + TypeScript
+- Tailwind CSS 4 (vía Turbopack)
+- `next/font` con Anton, Montserrat e Inter
+- Iconos Phosphor
+
+## Comandos
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm run dev      # desarrollo en http://localhost:3000
+npm run build    # build de producción
+npm run start    # servir el build
+npm run lint     # ESLint
+npx tsc --noEmit # chequeo de tipos
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Estructura
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```
+app/
+  page.tsx                  Home
+  blog/page.tsx             Listado de artículos
+  blog/[slug]/page.tsx      Artículo dinámico
+  globals.css               Tokens de diseño y utilidades
+  opengraph-image.tsx       Imagen OG generada
+components/
+  home/                     Secciones del home
+  blog/                     Cards, filtros y compartir
+  layout/                   Header, footer y logo
+  ui/                       Botones, headings y reveal
+lib/
+  site.ts                   Marca, navegación, servicios y contacto
+  posts.ts                  Contenido del blog
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Editar contenido
 
-## Learn More
+- Marca, email, dominio, navegación y servicios: `lib/site.ts`.
+- Artículos, categorías, autores y fechas: `lib/posts.ts`.
+- Tokens de color, tipografía, radios y motion: `app/globals.css`.
 
-To learn more about Next.js, take a look at the following resources:
+## Sistema visual
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- Fondo `#050607`, superficie `#171B1B`, lima `#D7FF00`, eléctrico `#A6E900`, blanco `#FFFFFF`.
+- Proporción objetivo: 70% negro, 20% blanco, 10% verde.
+- Titulares Anton, encabezados Montserrat 800, cuerpo Inter.
+- Radios 4/6/10/14 px, bordes lima translúcidos y glow contenido.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## SEO
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Metadata, Open Graph, Twitter Card, JSON-LD, `sitemap.xml` y `robots.txt` incluidos. El dominio base se configura en `site.url` (`lib/site.ts`).
+# nbgfuna
