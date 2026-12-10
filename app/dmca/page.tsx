@@ -31,7 +31,6 @@ export default function DmcaPage() {
     <>
       <section className="pb-4 pt-8 sm:pt-12">
         <div className="container-x">
-          <Logo className="mb-8" />
           <nav aria-label="Ruta de navegación" className="flex flex-wrap items-center gap-2">
             <Link href="/" className="mono-label transition-colors hover:text-[var(--lime)]">
               Inicio
@@ -80,6 +79,10 @@ export default function DmcaPage() {
           </Reveal>
         </div>
       </section>
+
+      <div className="container-x flex justify-center py-10 sm:py-14">
+        <Logo />
+      </div>
 
       <div className="container-x pb-16">
         <div className="max-w-[720px] prose-neon">
