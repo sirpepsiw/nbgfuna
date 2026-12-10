@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowLeft, ArrowUpRight, ShieldCheck } from "@phosphor-icons/react/dist/ssr";
 import { CTASection } from "@/components/home/CTASection";
+import { Logo } from "@/components/layout/Logo";
 import { Reveal } from "@/components/ui/Reveal";
 import { site } from "@/lib/site";
 
@@ -30,6 +31,7 @@ export default function DmcaPage() {
     <>
       <section className="pb-4 pt-8 sm:pt-12">
         <div className="container-x">
+          <Logo className="mb-8" />
           <nav aria-label="Ruta de navegación" className="flex flex-wrap items-center gap-2">
             <Link href="/" className="mono-label transition-colors hover:text-[var(--lime)]">
               Inicio
