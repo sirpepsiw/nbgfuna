@@ -16,10 +16,10 @@ export function Logo({ className = "", compact = false }: LogoProps) {
       <Image
         src="/funalogo.png"
         alt="Funa NBG"
-        width={150}
-        height={100}
+        width={2167}
+        height={726}
         priority
-        sizes={compact ? "48px" : "66px"}
+        sizes={compact ? "96px" : "120px"}
         className={`w-auto transition-opacity duration-200 group-hover:opacity-80 ${
           compact ? "h-8" : "h-10"
         }`}
