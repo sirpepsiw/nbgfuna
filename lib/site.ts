@@ -3,6 +3,7 @@ export const site = {
   shortName: "Funa NBG",
   url: "https://funanbg.digital",
   email: "hola@funanbg.digital",
+  dmcaEmail: "dmca@funanbg.com",
   location: "Latinoamérica · Remoto",
   tagline: "Crecimiento real en redes.",
   description:
@@ -13,6 +14,7 @@ export const site = {
     { label: "Casos", href: "/#casos" },
     { label: "Blog", href: "/blog" },
     { label: "Contacto", href: "/#contacto" },
+    { label: "DMCA", href: "/dmca" },
   ],
 } as const;
 

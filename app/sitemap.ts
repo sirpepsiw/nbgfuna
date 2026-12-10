@@ -23,6 +23,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "weekly",
       priority: 0.9,
     },
+    {
+      url: `${site.url}/dmca`,
+      lastModified: "2026-12-10",
+      changeFrequency: "yearly" as const,
+      priority: 0.3,
+    },
     ...postUrls,
   ];
 }
