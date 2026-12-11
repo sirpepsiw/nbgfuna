@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { posts } from "@/lib/posts";
+import { team } from "@/lib/team";
 import { site } from "@/lib/site";
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -8,6 +9,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     lastModified: post.date,
     changeFrequency: "monthly" as const,
     priority: 0.7,
+  }));
+
+  const teamUrls = team.map((member) => ({
+    url: `${site.url}/equipo/${member.slug}`,
+    lastModified: "2026-12-11",
+    changeFrequency: "monthly" as const,
+    priority: 0.6,
   }));
 
   return [
@@ -30,5 +38,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.3,
     },
     ...postUrls,
+    ...teamUrls,
   ];
 }

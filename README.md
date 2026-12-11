@@ -27,22 +27,27 @@ app/
   page.tsx                  Home
   blog/page.tsx             Listado de artículos
   blog/[slug]/page.tsx      Artículo dinámico
+  equipo/[slug]/page.tsx    Perfil de equipo (ruta directa)
+  @modal/                   Slot paralelo: modal de equipo con ruta interceptada
   globals.css               Tokens de diseño y utilidades
   opengraph-image.tsx       Imagen OG generada
 components/
   home/                     Secciones del home
+  team/                     Cards, modal y perfil de equipo
   blog/                     Cards, filtros y compartir
   layout/                   Header, footer y logo
   ui/                       Botones, headings y reveal
 lib/
   site.ts                   Marca, navegación, servicios y contacto
   posts.ts                  Contenido del blog
+  team.ts                   Equipo: nombres, cargos, bios y fotos
 ```
 
 ## Editar contenido
 
 - Marca, email, dominio, navegación y servicios: `lib/site.ts`.
 - Artículos, categorías, autores y fechas: `lib/posts.ts`.
+- Equipo, cargos, bios, fotos y punto focal de cada retrato: `lib/team.ts`.
 - Tokens de color, tipografía, radios y motion: `app/globals.css`.
 
 ## Sistema visual

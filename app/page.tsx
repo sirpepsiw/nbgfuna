@@ -5,6 +5,7 @@ import { Services } from "@/components/home/Services";
 import { Manifesto } from "@/components/home/Manifesto";
 import { Process } from "@/components/home/Process";
 import { Results } from "@/components/home/Results";
+import { Team } from "@/components/home/Team";
 import { BlogPreview } from "@/components/home/BlogPreview";
 import { Values } from "@/components/home/Values";
 import { CTASection } from "@/components/home/CTASection";
@@ -37,6 +38,7 @@ export default function Home() {
       <Manifesto />
       <Process />
       <Results />
+      <Team />
       <BlogPreview />
       <Values />
       <CTASection />
